@@ -1,0 +1,5 @@
+Snacker is designed to incorporate as much information as possible for every food item. A large amount of this information can be scraped from massive repositories like [FoodData Central](https://fdc.nal.usda.gov/), but the main appeal is being able to tie additional information, like dietary restrictions, cooking preparation, and more to create a single-destination, completely-comprehensive database.
+
+One additional piece of information to preface everything is that this is **built from the perspective of the United States**. Specifically, this means that the primary source of data will be sources like the FDA and the USDA. I do also wish to incorporate data from as many countries and regulatory boards as possible, but the structure of the database will treat FDA Nutrition Facts as the "default" nutrition information. That said, there is nothing stopping anyone referencing this API to prefer say, the UK's nutritional information, over the FDA Nutrition Facts.
+
+##
